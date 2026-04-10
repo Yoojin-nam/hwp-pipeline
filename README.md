@@ -24,7 +24,7 @@ Korean government forms, academic templates, and institutional documents are dis
 ### 1. Install
 
 ```bash
-git clone https://github.com/your-username/hwp-pipeline.git
+git clone https://github.com/Yoojin-nam/hwp-pipeline.git
 cp -r hwp-pipeline ~/.claude/skills/hwp-pipeline
 cd ~/.claude/skills/hwp-pipeline
 bash setup.sh
